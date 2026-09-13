@@ -1,5 +1,6 @@
 import type { LeadPayload } from "@/types";
 import type { LeadQualification } from "@/lib/agents/types";
+import { insertLeadForDashboard } from "@/lib/supabase-leads";
 
 export interface StoredLead extends LeadPayload {
   id: string;
@@ -18,6 +19,13 @@ const leads: StoredLead[] = [];
 
 export function saveLead(lead: StoredLead) {
   leads.unshift(lead);
+  void insertLeadForDashboard({
+    nombre: lead.name,
+    telefono: lead.phone,
+    email: lead.email,
+    mensaje: lead.message,
+    origen: lead.source,
+  });
   return lead;
 }
 
