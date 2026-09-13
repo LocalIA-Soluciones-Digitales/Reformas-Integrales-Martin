@@ -7,7 +7,6 @@ import { ArrowRight, PlayCircle, ChevronDown } from "lucide-react";
 import { useGsapParallax } from "@/hooks/use-gsap-parallax";
 import { VideoBackground } from "@/components/media/video-background";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { COMPANY } from "@/lib/constants";
 
 const easeOutExpo = [0.16, 1, 0.3, 1] as const;
@@ -21,7 +20,7 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative z-0 flex h-screen min-h-[720px] w-full items-end overflow-hidden bg-carbon"
+      className="relative z-0 flex min-h-screen w-full items-end overflow-hidden bg-carbon"
     >
       <div ref={imageRef} className="absolute inset-0 -z-10 h-[120%] w-full">
         <VideoBackground
@@ -32,21 +31,11 @@ export function Hero() {
       </div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-carbon via-carbon/50 to-carbon/20" />
 
-      <div className="container-premium relative z-10 flex w-full flex-col gap-8 pb-28 pt-40">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: easeOutExpo }}
-        >
-          <Badge variant="orange" className="bg-orange/15 text-orange-light">
-            Reformas premium en Barakaldo · Bizkaia
-          </Badge>
-        </motion.div>
-
+      <div className="container-premium relative z-10 flex w-full flex-col gap-5 pb-16 pt-28 sm:gap-8 sm:pb-28 sm:pt-40">
         <motion.h1
           initial={{ opacity: 0, y: 32 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.15, ease: easeOutExpo }}
+          transition={{ duration: 0.7, ease: easeOutExpo }}
           className="max-w-4xl text-balance font-display text-5xl font-bold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl"
         >
           Transformamos espacios.
