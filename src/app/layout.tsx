@@ -21,7 +21,14 @@ const manrope = Manrope({
   display: "swap",
 });
 
-export const metadata: Metadata = buildMetadata();
+export const metadata: Metadata = {
+  ...buildMetadata(),
+  appleWebApp: {
+    capable: true,
+    title: "R. Martín",
+    statusBarStyle: "black-translucent",
+  },
+};
 
 export const viewport: Viewport = {
   themeColor: "#0a0a0a",
