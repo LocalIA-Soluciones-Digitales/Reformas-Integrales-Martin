@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ...buildMetadata(),
   appleWebApp: {
     capable: true,
-    title: "R. Martín",
+    title: "Reformas",
     statusBarStyle: "black-translucent",
   },
 };

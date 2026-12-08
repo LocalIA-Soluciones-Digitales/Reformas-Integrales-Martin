@@ -29,7 +29,7 @@ export class FollowUpAgent implements Agent<FollowUpInput, FollowUpTask> {
       leadId,
       scheduledFor,
       channel: "whatsapp",
-      message: `Hola ${lead.name}, somos Reformas Integrales Martín. Vimos tu interés en ${lead.service ?? "una reforma"} y queríamos saber si tienes alguna duda que podamos resolver.`,
+      message: `Hola ${lead.name}, somos Reformas Integrales. Vimos tu interés en ${lead.service ?? "una reforma"} y queríamos saber si tienes alguna duda que podamos resolver.`,
     };
   }
 }

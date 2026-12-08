@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { COMPANY } from "@/lib/constants";
 
-const DEFAULT_TITLE = "Reformas Integrales Martín | Reformas en Barakaldo y Bizkaia";
+const DEFAULT_TITLE = "Reformas Integrales | Reformas de viviendas y locales en Bizkaia";
 const DEFAULT_DESCRIPTION =
-  "Empresa de reformas integrales en Barakaldo con más de 14 años de experiencia. Reforma de cocinas, baños y viviendas en toda Bizkaia. Presupuesto sin compromiso.";
+  "Empresa de reformas integrales con más de 14 años de experiencia. Reforma de cocinas, baños y viviendas en toda Bizkaia. Presupuesto sin compromiso.";
 
 interface BuildMetadataOptions {
   title?: string;
@@ -25,15 +25,15 @@ export function buildMetadata({
     title: fullTitle,
     description,
     keywords: [
-      "reformas integrales barakaldo",
-      "empresa de reformas barakaldo",
+      "reformas integrales",
+      "empresa de reformas",
       "reformas bizkaia",
-      "reforma de baños barakaldo",
+      "reforma de baños",
       "reforma de cocinas bizkaia",
       "reformas de viviendas bizkaia",
       ...keywords,
     ],
-    authors: [{ name: COMPANY.owner }],
+    authors: [{ name: COMPANY.name }],
     creator: COMPANY.name,
     publisher: COMPANY.name,
     metadataBase: new URL(COMPANY.siteUrl),

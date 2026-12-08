@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Reformas Integrales Martín",
-    short_name: "R. Martín",
+    name: "Reformas Integrales",
+    short_name: "Reformas",
     description: "Reformas integrales de viviendas: presupuesto y contacto.",
     start_url: "/",
     display: "standalone",

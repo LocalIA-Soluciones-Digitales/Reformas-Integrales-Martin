@@ -1,4 +1,4 @@
-# Prompts de imagen — Reformas Integrales Martín
+# Prompts de imagen — Reformas Integrales
 
 11 prompts (10 fotografías + 1 lámina de plano) listos para generar la
 imaginería real del sitio. Se mantienen en **inglés** porque los modelos de

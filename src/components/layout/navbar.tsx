@@ -48,10 +48,10 @@ export function Navbar() {
         <nav className="container-premium flex h-20 items-center justify-between">
           <Link href="/" className="flex flex-col leading-none">
             <span className="font-display text-lg font-bold tracking-tight text-white">
-              REFORMAS <span className="text-orange">MARTÍN</span>
+              REFORMAS <span className="text-orange">INTEGRALES</span>
             </span>
             <span className="text-[10px] font-medium uppercase tracking-[0.28em] text-white/50">
-              Barakaldo · Bizkaia
+              Bizkaia · Reformas
             </span>
           </Link>
 

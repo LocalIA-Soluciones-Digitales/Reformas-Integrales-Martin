@@ -8,10 +8,6 @@ export function getLocalBusinessSchema() {
     "@id": `${COMPANY.siteUrl}/#organization`,
     name: COMPANY.name,
     legalName: COMPANY.legalName,
-    founder: {
-      "@type": "Person",
-      name: COMPANY.owner,
-    },
     image: `${COMPANY.siteUrl}/og-image.jpg`,
     url: COMPANY.siteUrl,
     telephone: COMPANY.phone.replace(/\s+/g, ""),
@@ -19,20 +15,13 @@ export function getLocalBusinessSchema() {
     priceRange: "€€",
     address: {
       "@type": "PostalAddress",
-      addressLocality: COMPANY.addressLocality,
       addressRegion: COMPANY.addressRegion,
-      postalCode: COMPANY.postalCode,
       addressCountry: "ES",
     },
     areaServed: COMPANY.serviceArea.map((area) => ({
       "@type": "City",
       name: area,
     })),
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 43.2975,
-      longitude: -2.9899,
-    },
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: [

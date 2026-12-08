@@ -1,16 +1,13 @@
 export const COMPANY = {
-  name: "Reformas Integrales Martín",
-  legalName: "Reformas Integrales Martín",
-  owner: "Samuel Martín Cano",
-  phone: "679 656 508",
-  phoneDisplay: "679 656 508",
-  email: "reformasintegralesmartin@gmail.com",
-  city: "Barakaldo",
+  name: "Reformas Integrales",
+  legalName: "Reformas Integrales",
+  // Datos de contacto de demostración (sitio demo, no pertenecen a ningún negocio real).
+  phone: "600 000 000",
+  phoneDisplay: "600 000 000",
+  email: "info@example.com",
   region: "Bizkaia",
   country: "España",
-  addressLocality: "Barakaldo",
   addressRegion: "País Vasco",
-  postalCode: "48901",
   foundingYear: 2011,
   yearsExperience: new Date().getFullYear() - 2011,
   serviceArea: [
@@ -27,7 +24,7 @@ export const COMPANY = {
     instagram: "https://instagram.com",
     facebook: "https://facebook.com",
   },
-  siteUrl: "https://reformasintegralesmartin.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
 } as const;
 
 export const NAV_LINKS = [

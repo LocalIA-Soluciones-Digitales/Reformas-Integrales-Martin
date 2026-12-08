@@ -30,11 +30,11 @@ export function Footer() {
       <div className="container-premium grid gap-12 py-20 md:grid-cols-2 lg:grid-cols-4">
         <div className="flex flex-col gap-4">
           <span className="font-display text-xl font-bold tracking-tight">
-            REFORMAS <span className="text-orange">MARTÍN</span>
+            REFORMAS <span className="text-orange">INTEGRALES</span>
           </span>
           <p className="max-w-xs text-sm leading-relaxed text-white/55">
             Reformas integrales de vivienda y locales comerciales en
-            Barakaldo y toda Bizkaia. Calidad premium, plazos garantizados.
+            toda Bizkaia. Calidad premium, plazos garantizados.
           </p>
           <div className="mt-2 flex items-center gap-3">
             <a
@@ -119,7 +119,7 @@ export function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-orange" />
-              {COMPANY.city}, {COMPANY.region}
+              {COMPANY.region}, {COMPANY.country}
             </li>
           </ul>
         </div>
@@ -130,7 +130,7 @@ export function Footer() {
           <p>
             © {year} {COMPANY.name}. Todos los derechos reservados.
           </p>
-          <p>{COMPANY.owner} · CIF/NIF a solicitud</p>
+          <p>Sitio de demostración</p>
         </div>
       </div>
     </footer>

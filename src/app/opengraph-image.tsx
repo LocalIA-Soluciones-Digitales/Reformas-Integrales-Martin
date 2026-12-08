@@ -28,7 +28,7 @@ export default async function OpengraphImage() {
               textTransform: "uppercase",
             }}
           >
-            {COMPANY.city} · {COMPANY.region}
+            {COMPANY.region} · {COMPANY.country}
           </span>
         </div>
 
@@ -41,17 +41,8 @@ export default async function OpengraphImage() {
               lineHeight: 1.05,
             }}
           >
-            Reformas Integrales
-          </span>
-          <span
-            style={{
-              color: "#e8621e",
-              fontSize: 72,
-              fontWeight: 800,
-              lineHeight: 1.05,
-            }}
-          >
-            Martín
+            Reformas{" "}
+            <span style={{ color: "#e8621e" }}>Integrales</span>
           </span>
           <span
             style={{

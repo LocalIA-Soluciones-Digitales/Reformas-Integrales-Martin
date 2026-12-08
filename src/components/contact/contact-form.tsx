@@ -52,7 +52,7 @@ export function ContactForm() {
           ¡Mensaje enviado!
         </h3>
         <p className="max-w-sm text-sm text-stone">
-          Gracias por contactar con Reformas Integrales Martín. Te
+          Gracias por contactar con Reformas Integrales. Te
           responderemos en menos de 24 horas laborables.
         </p>
         <Button variant="outline" onClick={() => setStatus("idle")}>
@@ -138,7 +138,7 @@ export function ContactForm() {
       </Button>
       <p className="text-center text-xs text-stone">
         Al enviar este formulario aceptas ser contactado por Reformas
-        Integrales Martín respecto a tu solicitud.
+        Integrales respecto a tu solicitud.
       </p>
     </form>
   );

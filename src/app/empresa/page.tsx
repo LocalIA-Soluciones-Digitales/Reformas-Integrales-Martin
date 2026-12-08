@@ -12,7 +12,7 @@ import { getBreadcrumbSchema } from "@/lib/seo/schema";
 export const metadata: Metadata = buildMetadata({
   title: "Empresa",
   description:
-    "Conoce Reformas Integrales Martín: historia, misión, valores y garantías de la empresa de reformas de referencia en Barakaldo, Bizkaia.",
+    "Conoce Reformas Integrales: historia, misión, valores y garantías de una empresa de reformas de referencia en Bizkaia.",
   path: "/empresa",
 });
 
@@ -71,8 +71,7 @@ export default function EmpresaPage() {
               Bizkaia
             </h1>
             <p className="mt-5 leading-relaxed text-white/65">
-              {COMPANY.name} nació en Barakaldo de la mano de {COMPANY.owner},
-              con la idea de acabar con las reformas llenas de sorpresas:
+              {COMPANY.name} nació con la idea de acabar con las reformas llenas de sorpresas:
               plazos que se alargan, presupuestos que suben y una obra sin
               nadie al mando. Desde entonces hemos construido un equipo
               propio de profesionales para ofrecer un servicio integral,
@@ -165,8 +164,8 @@ export default function EmpresaPage() {
           </h2>
           <p className="max-w-lg text-stone">
             Albañiles, electricistas, fontaneros y pintores que trabajan
-            juntos desde hace años, coordinados por {COMPANY.owner} en cada
-            obra.
+            juntos desde hace años, coordinados por un jefe de obra en
+            cada proyecto.
           </p>
         </div>
       </section>

@@ -13,9 +13,9 @@ import { getBreadcrumbSchema } from "@/lib/seo/schema";
 export const metadata: Metadata = buildMetadata({
   title: "Contacto",
   description:
-    "Contacta con Reformas Integrales Martín en Barakaldo. Solicita tu presupuesto de reforma sin compromiso por teléfono, WhatsApp o formulario.",
+    "Contacta con Reformas Integrales. Solicita tu presupuesto de reforma sin compromiso por teléfono, WhatsApp o formulario.",
   path: "/contacto",
-  keywords: ["contacto reformas barakaldo", "presupuesto reforma bizkaia"],
+  keywords: ["contacto empresa de reformas", "presupuesto reforma bizkaia"],
 });
 
 const CONTACT_CARDS = [
@@ -34,8 +34,8 @@ const CONTACT_CARDS = [
   {
     icon: MapPin,
     label: "Ubicación",
-    value: `${COMPANY.city}, ${COMPANY.region}`,
-    href: "https://maps.google.com/?q=Barakaldo,Bizkaia",
+    value: `${COMPANY.region}, ${COMPANY.country}`,
+    href: "https://maps.google.com/?q=Bizkaia",
   },
   {
     icon: Clock,
@@ -125,8 +125,8 @@ export default function ContactoPage() {
       <section className="border-t border-line">
         <div className="aspect-[21/9] w-full">
           <iframe
-            title="Ubicación en Barakaldo, Bizkaia"
-            src="https://www.google.com/maps?q=Barakaldo,Bizkaia&output=embed"
+            title="Zona de trabajo: Bizkaia"
+            src="https://www.google.com/maps?q=Bizkaia&output=embed"
             className="h-full w-full"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

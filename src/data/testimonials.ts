@@ -6,7 +6,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Ainhoa L.",
     location: "Barakaldo",
     rating: 5,
-    text: "Reformaron nuestro piso entero y el resultado superó lo que imaginábamos. Samuel estuvo pendiente de cada detalle y cumplieron el plazo acordado al día.",
+    text: "Reformaron nuestro piso entero y el resultado superó lo que imaginábamos. El jefe de obra estuvo pendiente de cada detalle y cumplieron el plazo acordado al día.",
     projectType: "Reforma integral",
   },
   {

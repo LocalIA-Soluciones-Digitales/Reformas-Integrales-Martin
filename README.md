@@ -1,11 +1,11 @@
-# Reformas Integrales Martín
+# Reformas Integrales — Demo
 
-Web corporativa premium para **Reformas Integrales Martín**, empresa de
-reformas integrales en Barakaldo (Bizkaia) dirigida por Samuel Martín Cano.
+Proyecto de demostración: web corporativa premium y software de gestión
+(leads, presupuestos, agentes IA) para una empresa de **reformas integrales**.
 
-- **Teléfono:** 679 656 508
-- **Email:** reformasintegralesmartin@gmail.com
-- **Ubicación:** Barakaldo, Bizkaia
+Todos los datos de contacto (teléfono, email, ubicación), proyectos y
+testimonios son ficticios y sirven solo como contenido de ejemplo. Los datos
+de empresa se centralizan en [`src/lib/constants.ts`](src/lib/constants.ts).
 
 ## Stack técnico
 
@@ -121,7 +121,7 @@ Variables de entorno de referencia en [`.env.example`](.env.example).
 
 ## SEO
 
-Optimizado para búsquedas locales en Barakaldo y Bizkaia (reformas
+Optimizado para búsquedas locales en Bizkaia (reformas
 integrales, reforma de baños, reforma de cocinas, rehabilitación). Incluye
 `robots.ts` y `sitemap.ts` dinámicos, metadata por página vía
 `buildMetadata()`, y datos estructurados JSON-LD: `HomeAndConstructionBusiness`,

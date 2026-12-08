@@ -49,7 +49,7 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.3, ease: easeOutExpo }}
           className="max-w-xl text-balance text-lg leading-relaxed text-white/70"
         >
-          Especialistas en reformas integrales en Barakaldo y Bizkaia. Más de{" "}
+          Especialistas en reformas integrales en Bizkaia. Más de{" "}
           {COMPANY.yearsExperience} años convirtiendo viviendas y locales en
           espacios con acabados de calidad premium.
         </motion.p>

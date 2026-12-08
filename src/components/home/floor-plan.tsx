@@ -311,7 +311,7 @@ export function FloorPlan() {
           <div className="absolute bottom-4 right-4 flex divide-x divide-line overflow-hidden rounded-md border border-line bg-white/95 text-[9px] leading-tight text-stone shadow-sm">
             <div className="px-3 py-1.5">
               <p className="font-display font-semibold uppercase tracking-[0.1em] text-carbon">
-                Reformas Martín
+                Reformas Integrales
               </p>
               <p className="uppercase tracking-[0.08em]">Planta general acotada</p>
             </div>
